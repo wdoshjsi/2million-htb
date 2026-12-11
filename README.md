@@ -87,7 +87,7 @@ Every machine I solve is another opportunity to improve my methodology, technica
 
 ---
 
-\<p align="center">
-&#x20; \<b>Happy Hacking! 💀\</b>\<br>
-&#x20; \<i>Learn • Investigate • Exploit • Document • Repeat\</i>
-\</p>
+<p align="center">
+  <b>Happy Hacking! 💀</b><br>
+  <i>Learn • Investigate • Exploit • Document • Repeat</i>
+</p>
