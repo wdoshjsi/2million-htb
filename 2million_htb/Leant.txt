@@ -1,0 +1,4 @@
+1.curl -sv 2million.htb/api/v1 --cookie "PHPSESSID=1mnelumlrc66dt5kdlc5u1te75" | jq => to find apis in a website.(if we are sure there are multiple apis we are interacting with.)
+2.Use chatgpt or any ai to get how the input is validated here, then try to use os command injection if it is processing with os.
+3.use chatgpt or any ai, to get fastest result about what is the link in cves with kernal info.
+4.
