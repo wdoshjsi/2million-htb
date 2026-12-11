@@ -1,6 +1,6 @@
 # 🖥️ TwoMillion — Hack The Box Writeup
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Hack%20The%20Box-green?style=for-the-badge](https://img.shields.io/badge/Platform-Hack%20The%20Box-green?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/OS-Linux-orange?style=for-the-badge](https://img.shields.io/badge/OS-Linux-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" /> \</p>
+<p align="center">   <img src="https://img.shields.io/badge/Platform-Hack%20The%20Box-green?style=for-the-badge" />   <img src="https://img.shields.io/badge/OS-Linux-orange?style=for-the-badge" />   <img src="https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge" />   <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" /> </p>
 
 > A complete walkthrough and technical investigation of the **TwoMillion** machine from Hack The Box.
 
